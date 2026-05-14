@@ -1,0 +1,10 @@
+flask>=3.0
+onnxruntime>=1.17
+insightface>=0.7
+opencv-python-headless>=4.9
+Pillow>=10.0
+numpy>=1.26
+scikit-learn>=1.4
+tqdm>=4.66
+requests>=2.31
+anthropic>=0.25.0
